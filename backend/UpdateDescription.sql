@@ -1,0 +1,4 @@
+-- Update iPhone 16 Pro Max description with complete text
+UPDATE Products 
+SET Description = 'The iPhone 16 Pro features Apple''s most advanced camera system to date, engineered for precision photography and professional-grade video. It is equipped with a triple-lens camera setup, including a 48MP main sensor with advanced computational photography capabilities. The device supports 4K video recording with ProRes and offers exceptional low-light performance. With the powerful A18 Pro chip, users experience lightning-fast performance for demanding applications and games. The titanium design provides durability while maintaining a premium feel. Advanced features include Action Button customization, USB-C connectivity, and up to 29 hours of video playback battery life.'
+WHERE Id = 2;
